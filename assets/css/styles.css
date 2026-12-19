@@ -111,7 +111,7 @@ img {
 @media (width <= 1150px) {
 	.nav__menu {
 		position: fixed;
-		top: 0; /* -120% */
+		top: -120%; 
 		left: 0;
 		width: 100%;
 		background-color: hsla(0, 0%, 0%, 0.05);
@@ -185,7 +185,30 @@ img {
 
 
 /* For large devices <> */
+@media (width >= 1150px) {
+	.container {
+		margin-inline: auto;
+	}
 
+	.nav {
+		position: relative;
+		height: calc(var(--header-height) + 2rem);
+	}
+	.nav__toggle, .nav__close {
+		display: none;
+	}
+	.nav__menu {
+		position: absolute;
+		left: 0;
+		right: 0;
+		width: max-content;
+		margin-inline: auto;
+	}
+	.nav__list {
+		flex-direction: row;
+		column-gap: 4rem;
+	}
+}
 
 /* For high-end devices */
 
