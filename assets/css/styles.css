@@ -90,7 +90,7 @@ img {
 	width: 100%;
 	top: 0;
 	left: 0;
-	background-color: #000;
+	background-color: transparent;
 	z-index: 100;
 }
 
@@ -361,7 +361,10 @@ img {
 }
 
 /* Active size */
-
+.active-size {
+	background-color: var(--white-color);
+	color: var(--black-color);
+}
 
 /*=============== BREAKPOINTS ===============*/
 /* For small devices <> */
