@@ -368,10 +368,28 @@ img {
 
 /*=============== BREAKPOINTS ===============*/
 /* For small devices <> */
-
+@media (width <= 340px) {
+	.home__title {
+		font-size: 8rem;
+	}
+}
 
 /* For medium devices <> */
+@media (width >= 540px) {
+	.home__container {
+		grid-template-columns: 520px;
+		justify-content: center;
+	}
 
+	.home__sizes, 
+	.home__social {
+		right: calc((100% - 520px) / 2);
+	}
+
+	.home__arrows {
+		left: calc((100% - 520px) / 2);
+	}
+}
 
 /* For large devices <> */
 @media (width >= 1150px) {
@@ -397,9 +415,108 @@ img {
 		flex-direction: row;
 		column-gap: 4rem;
 	}
+
+	.home__article {
+		padding-block: 8.5rem 13.25rem;
+	}
+
+	.home__container {
+		grid-template-columns: initial;
+		justify-content: initial;
+	}
+
+	.home__glow {
+		width: 580px;
+		height: 580px;
+		top: -1.5rem;
+		filter: blur(150px);
+	}
+
+	.home__title {
+		top: 3rem;
+	}
+
+	.home__images {
+		margin-bottom: 0;
+	}
+
+	.home__juice {
+		width: 250px;
+	}
+
+	.home__stamp-1 {
+		width: 170px;
+		top: 0;
+		left: -11.5rem;
+	}
+
+	.home__stamp-2 {
+		width: 140px;
+		top: 5.5rem;
+		right: -6rem;
+	}
+
+	.home__stamp-3 {
+		width: 170px;
+		bottom: -0.75rem;
+		right: -6rem;
+	}
+
+	.home__stamp-4 {
+		width: 140px;
+		bottom: 3.5rem;
+		left: -6rem;
+	}
+
+	.home__data {
+		position: absolute;
+		left: 0;
+		bottom: -10.25rem;
+		width: 432px;
+	}
+
+	.home__sizes {
+		top: 0;
+		right: calc((100% - 1120px) / 2);
+		row-gap: 1.5rem;
+	}
+
+	.home__size {
+		width: 48px;
+		height: 48px;
+	}
+
+	.home__arrows {
+		left: 0;
+		right: 0;
+		width: max-content;
+		margin-inline: auto;
+		column-gap: 1rem;
+	}
+
+	.home__social {
+		right: calc((100% - 1120px) / 2);
+		column-gap: 1rem;
+	}
+
+	.home__social-link {
+		font-size: 1.5rem;
+	}
 }
 
 /* For high-end devices */
-
+@media (width >= 320px) and (height >= 840px) {
+	.home__article {
+		min-height: 100svh;
+		display: grid;
+		align-content: center;
+	}
+}
 
 /* For taller devices <> */
+@media (width >= 1536px) and (height >= 864px) {
+	.home__article {
+		height: 100vh;
+		display: initial;
+	}
+}
